@@ -108,8 +108,8 @@
 
 ### 1. Projeyi Klonla
 
-    git clone https://github.com/omertarikbayir/pdf-manager.git
-    cd pdf-manager
+    git clone https://github.com/omertarikbayir/PDFManager.git
+    cd PDFManager
 
 ### 2. Bağımlılıkları Yükle
 
@@ -227,8 +227,8 @@
 
 ### Quick Start
 
-    git clone https://github.com/omertarikbayir/pdf-manager.git
-    cd pdf-manager
+    git clone https://github.com/omertarikbayir/PDFManager.git
+    cd PDFManager
 
     npm install
 
